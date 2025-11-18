@@ -1,0 +1,72 @@
+{
+  "form-fields": [
+    {
+      "name": "firstName",
+      "label": "First Name",
+      "type": "text",
+      "required": true,
+      "maxLength": 100
+    },
+    {
+      "name": "lastName",
+      "label": "Last Name",
+      "type": "text",
+      "required": true,
+      "maxLength": 100
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true
+    },
+    {
+      "name": "phone",
+      "label": "Phone Number",
+      "type": "tel",
+      "required": true
+    },
+    {
+      "name": "publication",
+      "label": "Publication",
+      "type": "text",
+      "required": true,
+      "maxLength": 200
+    },
+    {
+      "name": "description",
+      "label": "Description",
+      "type": "textarea",
+      "required": true,
+      "maxLength": 1000
+    },
+    {
+      "name": "country",
+      "label": "Country",
+      "type": "select",
+      "required": false,
+      "options": [
+        "United States",
+        "United Kingdom",
+        "Canada",
+        "Australia",
+        "Germany",
+        "France",
+        "India",
+        "China",
+        "Japan",
+        "Brazil",
+        "Mexico",
+        "South Africa",
+        "Other"
+      ]
+    },
+    {
+      "name": "address",
+      "label": "Address",
+      "type": "textarea",
+      "required": false,
+      "maxLength": 500
+    }
+  ]
+}
